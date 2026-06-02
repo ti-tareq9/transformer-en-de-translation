@@ -1,0 +1,6 @@
+torch
+numpy
+matplotlib
+nltk
+scikit-learn
+tqdm
