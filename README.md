@@ -136,6 +136,10 @@ Training curves are stored in:
 results/loss_curve.png
 ```
 
+## BLEU Results
+- Metric: BLEU (sacreBLEU) on held-out test set = 2.1
+- Notes: Low score expected with a small dataset and a Transformer trained from scratch.
+
 ## Technologies Used
 
 - Python
@@ -147,7 +151,6 @@ results/loss_curve.png
 ## Future Improvements
 
 - Train on larger datasets
-- BLEU score evaluation
 - Beam Search decoding
 - Attention visualization
 - Byte Pair Encoding (BPE)
@@ -159,6 +162,6 @@ results/loss_curve.png
 
 **Tohidul Islam Tareq**
 
-B.Sc. Artificial Intelligence
+B.Sc. Computer Science and Artificial Intelligence
 
 Technische Hochschule Ingolstadt (THI)
